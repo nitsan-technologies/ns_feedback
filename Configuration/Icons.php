@@ -9,4 +9,12 @@ return [
         'provider' => SvgIconProvider::class,
         'source' => 'EXT:ns_feedback/Resources/Public/Icons/plugin-feedback.svg',
     ],
+    'tx_nsfeedback_domain_model_feedbacks' => [
+        'provider' => SvgIconProvider::class,
+        'source' => 'EXT:ns_feedback/Resources/Public/Icons/plugin-feedback.svg',
+    ],
+    'tx_nsfeedback_domain_model_report' => [
+        'provider' => SvgIconProvider::class,
+        'source' => 'EXT:ns_feedback/Resources/Public/Icons/plugin-feedback.svg',
+    ],
 ];

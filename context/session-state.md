@@ -1,5 +1,10 @@
 # ns_feedback — Session state
 
+## 2026-12-31 — backend record icons
+
+- TCA `iconfile` for feedback and report records pointed at GIF files that are not shipped.
+- Records now use the existing `plugin-feedback.svg` icon.
+
 ## 2026-10-12 — ns_license integration + premium strip
 
 - Branch `feature/ns-license-premium-strip` (from `origin/master` @ b7db3bd), commit 116f7af. Later strip

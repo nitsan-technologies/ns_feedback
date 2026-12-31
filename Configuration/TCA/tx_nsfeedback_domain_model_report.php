@@ -27,7 +27,7 @@ return [
             'ignorePageTypeRestriction' => true
         ],
         'searchFields' => 'page_title',
-        'iconfile' => 'EXT:ns_feedback/Resources/Public/Icons/tx_nsfeedback_domain_model_report.gif',
+        'iconfile' => 'EXT:ns_feedback/Resources/Public/Icons/plugin-feedback.svg',
     ],
     'types' => [
         '1' => ['showitem' => 'sys_language_uid, l10n_parent, l10n_diffsource, hidden, page_id, record_id, page_type, page_title, feedbacks, --div--;LLL:EXT:frontend/Resources/Private/Language/locallang_ttc.xlf:tabs.access, starttime, endtime'],

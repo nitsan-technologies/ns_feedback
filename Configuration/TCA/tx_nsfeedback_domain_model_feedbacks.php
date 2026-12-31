@@ -28,7 +28,7 @@ return [
             'ignorePageTypeRestriction' => true
         ],
         'searchFields' => 'comment,user_ip,feedback_type',
-        'iconfile' => 'EXT:ns_feedback/Resources/Public/Icons/tx_nsfeedback_domain_model_feedbacks.gif',
+        'iconfile' => 'EXT:ns_feedback/Resources/Public/Icons/plugin-feedback.svg',
     ],
     'types' => [
         '1' => ['showitem' => 'sys_language_uid, l10n_parent, l10n_diffsource, hidden, comment, user_ip, feedback_type, --div--;LLL:EXT:frontend/Resources/Private/Language/locallang_ttc.xlf:tabs.access, starttime, endtime'],
